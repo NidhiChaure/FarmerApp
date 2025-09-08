@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-07T12:38:23 IST" name="Default suite" finished-at="2025-07-07T12:39:03 IST" duration-ms="39534">
+    <groups>
+    </groups>
+    <test started-at="2025-07-07T12:38:23 IST" name="Default test" finished-at="2025-07-07T12:39:03 IST" duration-ms="39534">
+      <class name="Com.TestCases.TestcasesNew">
+        <test-method is-config="true" signature="startExtentReport()[pri:0, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:23 IST" name="startExtentReport" finished-at="2025-07-07T12:38:23 IST" duration-ms="432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startExtentReport -->
+        <test-method signature="TC_LoginTest()[pri:1, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:24 IST" name="TC_LoginTest" finished-at="2025-07-07T12:38:47 IST" duration-ms="23525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_LoginTest -->
+        <test-method signature="TC_001()[pri:2, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:47 IST" name="TC_001" finished-at="2025-07-07T12:38:50 IST" duration-ms="3046" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_001 -->
+        <test-method signature="TC_002()[pri:3, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:50 IST" name="TC_002" finished-at="2025-07-07T12:38:52 IST" duration-ms="1967" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_002 -->
+        <test-method signature="TC_003()[pri:4, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:52 IST" name="TC_003" finished-at="2025-07-07T12:38:54 IST" duration-ms="2290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_003 -->
+        <test-method signature="TC_004()[pri:5, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:54 IST" name="TC_004" finished-at="2025-07-07T12:38:58 IST" duration-ms="3504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_004 -->
+        <test-method signature="TC_005()[pri:6, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:58 IST" name="TC_005" finished-at="2025-07-07T12:38:59 IST" duration-ms="1610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_005 -->
+        <test-method signature="TC_006()[pri:7, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:38:59 IST" name="TC_006" finished-at="2025-07-07T12:39:03 IST" duration-ms="3519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_006 -->
+        <test-method is-config="true" signature="endtExtentReport()[pri:0, instance:Com.TestCases.TestcasesNew@2525ff7e]" started-at="2025-07-07T12:39:03 IST" name="endtExtentReport" finished-at="2025-07-07T12:39:04 IST" duration-ms="565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endtExtentReport -->
+      </class> <!-- Com.TestCases.TestcasesNew -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
